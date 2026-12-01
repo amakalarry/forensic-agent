@@ -40,7 +40,7 @@ The agent operates in a tiered autonomy model:
 
 ```bash
 # Clone the repo
-git clone https://github.com/cfemiadeyinka/forensic-agent.git
+git clone https://github.com/amakalarry/forensic-agent/.git
 cd forensic-agent
 
 # Install with pip
@@ -161,7 +161,7 @@ If you use ForensicAgent in academic work, please cite:
   author = {Femi-Adeyinka, Chiamaka},
   title = {ForensicAgent: An Agentic AI Framework for Digital Forensics and Incident Response},
   year = {2026},
-  url = {https://github.com/cfemiadeyinka/forensic-agent}
+  url = {https://github.com/amakalarry/forensic-agent}
 }
 ```
 
