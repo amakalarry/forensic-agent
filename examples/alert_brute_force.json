@@ -1,0 +1,13 @@
+{
+  "alert_id": "SIEM-2026-44900",
+  "type": "brute_force_authentication",
+  "source_ip": "185.220.101.42",
+  "target": "vpn.company.com",
+  "target_service": "Cisco AnyConnect VPN",
+  "failed_attempts": 847,
+  "successful_attempts": 1,
+  "compromised_account": "admin.jsmith",
+  "timeframe": "2026-03-12T02:00:00Z to 2026-03-12T02:47:00Z",
+  "source": "Cisco ISE",
+  "severity_hint": "high"
+}

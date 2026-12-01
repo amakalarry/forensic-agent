@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "forensic-agent"
+version = "0.1.0"
+description = "An agentic AI framework for Digital Forensics and Incident Response (DFIR)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Chiamaka Femi-Adeyinka", email = "amaka@shsu.edu" },
+]
+keywords = [
+    "dfir", "digital-forensics", "incident-response", "agentic-ai",
+    "cybersecurity", "mitre-attack", "threat-intelligence",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "anthropic>=0.40.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dns = ["dnspython>=2.6.0"]
+whois = ["python-whois>=0.9.0"]
+all = [
+    "dnspython>=2.6.0",
+    "python-whois>=0.9.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8.0",
+]
+
+[project.scripts]
+forensic-agent = "forensicagent.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cfemiadeyinka/forensic-agent"
+Documentation = "https://github.com/cfemiadeyinka/forensic-agent/tree/main/docs"
+Repository = "https://github.com/cfemiadeyinka/forensic-agent"
+Issues = "https://github.com/cfemiadeyinka/forensic-agent/issues"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

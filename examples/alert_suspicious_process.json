@@ -1,0 +1,16 @@
+{
+  "alert_id": "SIEM-2026-44821",
+  "type": "suspicious_process_execution",
+  "host": "WS-ACCT-014",
+  "user": "jdoe",
+  "process": "svchost_update.exe",
+  "path": "C:\\Users\\jdoe\\AppData\\Local\\Temp\\svchost_update.exe",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "parent_process": "outlook.exe",
+  "parent_pid": 2100,
+  "pid": 4821,
+  "command_line": "\"C:\\Users\\jdoe\\AppData\\Local\\Temp\\svchost_update.exe\" -silent",
+  "timestamp": "2026-03-11T14:23:17Z",
+  "source": "CrowdStrike Falcon",
+  "severity_hint": "medium"
+}
